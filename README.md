@@ -1,16 +1,23 @@
-## Hi there 👋
+Hi 👋 I'm Naveen R
 
-<!--
-**Naveen-Renga/Naveen-Renga** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science Engineering student passionate about Software Development.
 
-Here are some ideas to get you started:
+Skills:
+• Java
+• Data Structures
+• HTML, CSS, JavaScript
+• Python Flask
+• SQL
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Projects:
+• Kadhal Kuruvi – Love themed web application
+• Heart & Kidney Risk Analyzer
+• Emotion Detection Web App
+
+Currently Learning:
+• Core Java
+• Data Structures & Algorithms
+• Backend Development
+
+Goal:
+To become a Software Development Engineer (SDE)
